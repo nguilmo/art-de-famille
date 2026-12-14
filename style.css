@@ -1,0 +1,82 @@
+/* onglet agenda */
+
+.agenda {
+  display: flex;
+  padding-top: 24px;
+  padding-right: 30px;
+  padding-bottom: 30px;
+  padding-left: 24px;
+  gap: 20px;
+  opacity: 1;
+  border-radius: 5px;
+  background: var(--color-bleu, #66c4ec);
+}
+
+.b1 {
+  width: 252px;
+  height: 48px;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  opacity: 1;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background: var(--color-jaune, #feea0f);
+}
+.b2 {
+  width: 252px;
+  height: 48px;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  opacity: 1;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background: var(--color-vert, #3fab6d);
+  color: var(--color-blanc, #ffffff);
+}
+
+.b3 {
+  width: 252px;
+  height: 48px;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  opacity: 1;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background: var(--color-rose, #f5b1b8);
+}
+
+.b4 {
+  width: 252px;
+  height: 48px;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  opacity: 1;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background: var(--color-violet, #4e366d);
+}
+.b5 {
+  width: 252px;
+  height: 48px;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  opacity: 1;
+  box-shadow: 5px 5px 0px 0px #00000059;
+  background: var(--color-rouge, #eb5b5a);
+}
+.b6 {
+  width: 252px;
+  height: 48px;
+  padding-top: 10px;
+  padding-right: 18px;
+  padding-bottom: 10px;
+  padding-left: 18px;
+  opacity: 1;
+  box-shadow: 5px 5px 0px 0px #00000059;
+}

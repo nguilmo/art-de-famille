@@ -1,0 +1,174 @@
+/* champ */
+.boxmail {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.adress {
+  width: 360;
+  height: 56;
+  padding-top: 14px;
+  padding-right: 16px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+  opacity: 1;
+  border-width: 2px;
+  background: var(--color-blanc, #ffffff);
+  border: 2px solid var(--color-noir, #000000);
+}
+.adress:hover {
+  width: 360;
+  height: 56;
+  padding-top: 14px;
+  padding-right: 16px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+  opacity: 1;
+  border-width: 2px;
+  border: 3px solid var(--color-noir, #000000);
+  box-shadow: 4px 4px 0px 0px #feea0f;
+  background: var(--color-blanc, #ffffff);
+}
+
+.adress:active {
+  width: 360;
+  height: 56;
+  padding-top: 14px;
+  padding-right: 16px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+  opacity: 1;
+  border-width: 2px;
+  background: var(--color-blanc, #ffffff);
+  border: 2px solid var(--color-rouge, #eb5b5a);
+}
+
+/* spoiler */
+
+.sj {
+  display: flex;
+  padding-top: 24px;
+  padding-right: 28px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  gap: 24px;
+  opacity: 1;
+  border: 2px solid var(--color-noir, #000000);
+  background: var(--color-jaune, #feea0f);
+}
+
+.sb {
+  display: flex;
+  padding-top: 24px;
+  padding-right: 28px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  gap: 24px;
+  opacity: 1;
+  border: 2px solid var(--color-noir, #000000);
+  background: var(--color-jaune, #ffffff);
+}
+
+.sb {
+  display: flex;
+  padding-top: 24px;
+  padding-right: 28px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  gap: 24px;
+  opacity: 1;
+  border: 2px solid var(--color-noir, #000000);
+  background: var(--color-bleu, #66c4ec);
+}
+
+/* acordéon */
+
+.ab {
+  background: var(--color-blanc, #ffffff);
+  border: 2px solid var(--color-noir, #000000);
+  padding: 28px;
+}
+
+.ab:active {
+  display: flex;
+  padding-top: 24px;
+  padding-right: 28px;
+  padding-bottom: 24px;
+  padding-left: 28px;
+  gap: 12px;
+
+  opacity: 1;
+}
+.ab2 {
+  background: var(--color-jaune, #feea0f);
+  border: 2px solid var(--color-noir, #000000);
+  padding: 28px;
+}
+
+/* carte formule */
+
+.cj {
+  display: flex;
+  opacity: 1;
+  border-width: 2px;
+  padding: 40px;
+  background: var(--color-jaune, #feea0f);
+  border: 2px solid var(--color-noir, #000000);
+}
+.cb {
+  display: flex;
+  opacity: 1;
+  border-width: 2px;
+  padding: 40px;
+  background: var(--color-gris-clair, #f4f4f4);
+  border: 2px solid var(--color-noir, #000000);
+}
+
+.cj {
+  display: flex;
+  opacity: 1;
+  border-width: 2px;
+  padding: 40px;
+  background: var(--color-bleu, #66c4ec);
+  border: 2px solid var(--color-noir, #000000);
+}
+
+/* ligne tarif */
+
+.ligne1 {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  gap: 24px;
+  opacity: 1;
+  border-bottom-width: 1px;
+  border-bottom: 1px solid var(--color-noir, #000000);
+}
+.ligne2 {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  gap: 24px;
+  opacity: 1;
+  border-bottom-width: 1px;
+  border-bottom: 1px solid var(--color-noir, #000000);
+}
+
+.para {
+  display: flex;
+  flex-direction: column;
+}
+
+.t1 {
+  display: flex;
+  flex-direction: row;
+}
+
+.petit {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+}
