@@ -97,14 +97,18 @@ button {
 /* logo */
 
 .logo {
-  width: 153px;
-  height: 84px;
-  padding-top: 14px;
-  padding-right: 18px;
-  padding-bottom: 14px;
-  padding-left: 18px;
+  width: max-content;
+  padding-top: 12px;
+  padding-right: 16px;
+  padding-bottom: 12px;
+  padding-left: 16px;
   opacity: 1;
   background-color: var(--yellow);
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 26px;
+  line-height: 28px;
+  letter-spacing: 0px;
 }
 
 /* lien */
@@ -226,8 +230,6 @@ button {
 }
 
 .b-noir {
-  width: 258px;
-  height: 46px;
   padding-top: 13px;
   padding-right: 22px;
   padding-bottom: 13px;
@@ -238,8 +240,6 @@ button {
   color: white;
 }
 .b-noir:hover {
-  width: 258px;
-  height: 46px;
   padding-top: 13px;
   padding-right: 22px;
   padding-bottom: 13px;
@@ -249,8 +249,6 @@ button {
 }
 
 .b-noir:active {
-  width: 258px;
-  height: 46px;
   padding-top: 13px;
   padding-right: 22px;
   padding-bottom: 13px;
@@ -364,10 +362,9 @@ button {
 }
 
 .bandeau-dam {
-  width: 1440px;
   height: 40px;
   opacity: 1;
-  border: 18px dashed black;
+  border: 20px dashed black;
 }
 
 /* nav */
@@ -395,4 +392,45 @@ button {
 header {
   display: flex;
   justify-content: space-between;
+}
+
+.tab {
+  display: none;
+}
+
+.rigth {
+  justify-content: center;
+  align-items: center;
+}
+.ac {
+  font-style: Regular;
+  font-size: 17px;
+  line-height: 22px;
+  letter-spacing: 1.08px;
+  text-transform: uppercase;
+}
+.th {
+  width: max-content;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+}
+
+@media screen and (width >= 768px) {
+  .tab {
+    display: flex;
+  }
+  .nav {
+    display: none;
+  }
+  .rigth {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+  }
+  header {
+    padding-right: 40px;
+  }
 }
