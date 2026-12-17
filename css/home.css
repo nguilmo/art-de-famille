@@ -17,7 +17,10 @@
 /* onglet agenda */
 
 .agenda {
+  position: relative;
+  width: 100%;
   display: flex;
+  flex-direction: column;
   padding-top: 24px;
   padding-right: 30px;
   padding-bottom: 30px;
@@ -26,6 +29,7 @@
   opacity: 1;
   border-radius: 5px;
   background: var(--color-bleu, #66c4ec);
+  justify-content: space-around;
 }
 
 .b1 {
@@ -38,6 +42,14 @@
   opacity: 1;
   box-shadow: 5px 5px 0px 0px #00000059;
   background: var(--color-jaune, #feea0f);
+  width: max-content;
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
 }
 .b2 {
   width: 252px;
@@ -50,6 +62,15 @@
   box-shadow: 5px 5px 0px 0px #00000059;
   background: var(--color-vert, #3fab6d);
   color: var(--color-blanc, #ffffff);
+  color: white;
+  width: max-content;
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
 }
 
 .b3 {
@@ -62,6 +83,14 @@
   opacity: 1;
   box-shadow: 5px 5px 0px 0px #00000059;
   background: var(--color-rose, #f5b1b8);
+  width: max-content;
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
 }
 
 .b4 {
@@ -74,6 +103,15 @@
   opacity: 1;
   box-shadow: 5px 5px 0px 0px #00000059;
   background: var(--color-violet, #4e366d);
+  color: white;
+  width: max-content;
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
 }
 .b5 {
   width: 252px;
@@ -84,7 +122,15 @@
   padding-left: 18px;
   opacity: 1;
   box-shadow: 5px 5px 0px 0px #00000059;
-  background: var(--color-rouge, #eb5b5a);
+  background: var(--color-rose, #f5b1b8);
+  width: max-content;
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
 }
 .b6 {
   width: 252px;
@@ -95,6 +141,32 @@
   padding-left: 18px;
   opacity: 1;
   box-shadow: 5px 5px 0px 0px #00000059;
+  background: var(--color-rouge, #eb5b5a);
+  color: white;
+  width: max-content;
+  font-family: Figtree;
+  font-weight: 800;
+  font-style: ExtraBold;
+  font-size: 17px;
+  line-height: 28px;
+  letter-spacing: 0px;
+  text-transform: uppercase;
+}
+.b7 {
+  background-color: white;
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  font-family: Figtree;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  width: max-content;
 }
 
 h1 {
@@ -128,7 +200,9 @@ h1 {
   opacity: 1;
   color: white;
 }
-
+section {
+  min-height: 100vh;
+}
 video {
   position: absolute;
   inset: 0;
@@ -164,6 +238,7 @@ body {
   flex-direction: column;
   gap: 28px;
   opacity: 1;
+  width: 100%;
 }
 .badge {
   padding-top: 12px;
@@ -271,7 +346,7 @@ td {
   flex-direction: column;
   gap: 24px;
   opacity: 1;
-  align-items: flex-start;
+  align-self: flex-start;
 }
 .infos {
   display: flex;
@@ -294,6 +369,7 @@ td {
   letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--color-blanc, #ffffff);
+  max-width: max-content;
 }
 .g1 {
   font-family: Figtree;
@@ -311,6 +387,331 @@ td {
   line-height: 24px;
   letter-spacing: 0px;
 }
+.visite {
+  padding-top: 13px;
+  padding-right: 22px;
+  padding-bottom: 13px;
+  padding-left: 22px;
+  opacity: 1;
+  background: var(--color-noir, #000000);
+  color: white;
+  font-family: Figtree;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  max-width: max-content;
+}
+.left2 {
+  align-self: flex-start;
+}
+.nuage {
+  height: 70px;
+  opacity: 1;
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  justify-content: space-between;
+}
+.nu1 {
+  width: max-content;
+  align-self: flex-end;
+}
+.nu2 {
+  width: max-content;
+  align-self: flex-start;
+}
+.content {
+  gap: 24px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-direction: column;
+}
+.tout {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  flex-direction: column;
+  gap: 24px;
+}
+.rien {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: end;
+  flex-direction: column;
+}
+.nunu {
+  font-family: Permanent Marker;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 38px;
+  line-height: 40px;
+  letter-spacing: 0px;
+  text-transform: lowercase;
+}
+.textnu {
+  font-family: Figtree;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: center;
+}
+.case {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 8px;
+  gap: 12px;
+  opacity: 1;
+}
+.casedubas {
+  display: flex;
+  width: max-content;
+  flex-direction: row;
+  gap: 30px;
+}
+.textnu {
+  max-width: 335px;
+}
+td {
+  width: 166px;
+  height: 49px;
+  opacity: 1;
+  border-top-width: 1px;
+  border-left-width: 1px;
+  padding-top: 12px;
+  padding-right: 10px;
+  padding-bottom: 12px;
+  padding-left: 10px;
+}
+tbody {
+  display: grid;
+  gap: 0px;
+
+  grid-template-areas:
+    "a1 a2"
+    "a3 a4"
+    "a5 a6"
+    "a7 a8"
+    "a9 a10"
+    "a11 a12"
+    "a13 a14"
+    "a15 a16"
+    "a17 a18"
+    "a19 a20"
+    "a21 a22"
+    "a23 a24"
+    "a25 a26"
+    "a27 a28"
+    "a29 a30"
+    "a31 a32"
+    "a33 a34"
+    "a35 a36"
+    "a37 a38"
+    "a39 a40"
+    "a41 a42"
+    "a43 a44";
+}
+table {
+  border-collapse: collapse;
+}
+.lesartistes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  opacity: 1;
+  padding-top: 64px;
+  padding-right: 20px;
+  padding-bottom: 64px;
+  padding-left: 20px;
+  background-color: #f5b1b8;
+}
+
+.yellow {
+  background-color: #feea0f;
+}
+.green {
+  background-color: #3fab6d;
+}
+.white {
+  background-color: #ffffff;
+}
+
+.background {
+  background-color: #f5b1b8;
+}
+
+.purple {
+  background-color: #4e366d;
+}
+
+.red {
+  background-color: #eb5b5a;
+}
+.tr-border {
+  border: 1px black solid;
+}
+.black {
+  background-color: #000000;
+  color: white;
+}
+.table-title {
+  width: 336px;
+  height: 52px;
+  opacity: 1;
+  padding-top: 14px;
+  padding-right: 16px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+}
+.font {
+  font-family: Figtree;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0px;
+}
+.abys {
+  grid-area: a1;
+}
+.adventis {
+  grid-area: a2;
+}
+.airgone {
+  grid-area: a3;
+}
+.also {
+  grid-area: a4;
+}
+.favre {
+  grid-area: a5;
+}
+.mio {
+  grid-area: a6;
+}
+.axelle {
+  grid-area: a7;
+}
+.bleg {
+  grid-area: a8;
+}
+.boun {
+  grid-area: a9;
+}
+.capie {
+  grid-area: a10;
+}
+.carasco {
+  grid-area: a11;
+}
+.cecilie {
+  grid-area: a12;
+}
+.planche {
+  grid-area: a13;
+}
+.choper {
+  grid-area: a14;
+}
+.jnt {
+  grid-area: a15;
+}
+.richard {
+  grid-area: a16;
+}
+.fouapa {
+  grid-area: a17;
+}
+.mariotte {
+  grid-area: a18;
+}
+.laurie {
+  grid-area: a19;
+}
+.gol3m {
+  grid-area: a20;
+}
+.impackt {
+  grid-area: a21;
+}
+.angot {
+  grid-area: a22;
+}
+.kairos {
+  grid-area: a23;
+}
+.lgn {
+  grid-area: a24;
+}
+.ltd {
+  grid-area: a25;
+}
+.pouilhe {
+  grid-area: a26;
+}
+.theory {
+  grid-area: a27;
+}
+.duquesne {
+  grid-area: a28;
+}
+.mmm {
+  grid-area: a29;
+}
+.myet {
+  grid-area: a30;
+}
+.neogroov {
+  grid-area: a31;
+}
+.badout {
+  grid-area: a32;
+}
+.omg {
+  grid-area: a33;
+}
+.ortans {
+  grid-area: a34;
+}
+.osru {
+  grid-area: a35;
+}
+.peso {
+  grid-area: a36;
+}
+.pm {
+  grid-area: a37;
+}
+.piment {
+  grid-area: a38;
+}
+.cailliat {
+  grid-area: a39;
+}
+.shab {
+  grid-area: a40;
+}
+.convers {
+  grid-area: a41;
+}
+.spirale {
+  grid-area: a42;
+}
+.toki {
+  grid-area: a43;
+}
+.wign {
+  grid-area: a44;
+}
 
 @media screen and (width >= 768px) {
   .ama {
@@ -324,7 +725,39 @@ td {
   .omart {
     min-height: 560px;
   }
+  .right2 {
+    flex-direction: row;
+    display: flex;
+    width: 100%;
+  }
+  .hor1,
+  .hor2 {
+    width: 50%;
+  }
+  .case {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .casedubas {
+    gap: 12px;
+  }
+  section {
+    min-height: 75vh;
+  }
 }
+.svg {
+  width: 170.28060913085938px;
+  height: 61.83763122558594px;
+  opacity: 1;
+  top: 11.38px;
+  left: 3.39px;
+  border-width: 2.23px;
+}
+.textnu {
+  max-width: 540px;
+}
+
 @media screen and (width >= 1024px) {
   .ama {
     padding-top: 96px;
@@ -333,7 +766,112 @@ td {
     padding-left: 145px;
     opacity: 1;
   }
+  .agenda {
+    padding-top: 120px;
+    padding-right: 145px;
+    padding-bottom: 120px;
+    padding-left: 145px;
+    opacity: 1;
+  }
   .omart {
     min-height: none;
+  }
+  .top2 {
+    flex-direction: row;
+    gap: 64px;
+  }
+  .right2 {
+    gap: 32px;
+    min-width: 48%;
+  }
+  .bottom {
+    width: 100%;
+  }
+  .visite {
+    align-self: self-end;
+  }
+  .prepar {
+    height: 747px;
+    padding-top: 120px;
+    padding-right: 145px;
+    padding-bottom: 120px;
+    padding-left: 145px;
+    gap: 56px;
+    opacity: 1;
+  }
+  .left2 {
+    gap: 40px;
+    opacity: 1;
+    min-width: 48%;
+  }
+  .badge {
+    max-width: none;
+  }
+  .avant {
+    width: 100%;
+  }
+  .votre {
+    font-family: Figtree;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 72px;
+    line-height: 68px;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+  }
+  .nu1,
+  .nu2 {
+    position: absolute;
+  }
+  .svg {
+    width: 247.4744873046875px;
+    height: 89.87069702148438px;
+    opacity: 1;
+    top: 16.53px;
+    left: 4.13px;
+    border-width: 3.24px;
+  }
+  .nu1 {
+    top: 40px;
+    left: 25px;
+  }
+  .nu2 {
+    top: 120px;
+    right: 25px;
+  }
+  .textnu {
+    max-width: 540px;
+  }
+  .nunu {
+    font-family: Permanent Marker;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 64px;
+    line-height: 64px;
+    letter-spacing: 0px;
+    text-transform: lowercase;
+  }
+  .b1,
+  .b2,
+  .b3,
+  .b4,
+  .b5,
+  .b6,
+  .b7 {
+    padding-top: 10px;
+    padding-right: 18px;
+    padding-bottom: 10px;
+    padding-left: 18px;
+    opacity: 1;
+    font-family: Figtree;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 22px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    text-transform: uppercase;
+  }
+  .case {
+    max-width: 960px;
   }
 }
