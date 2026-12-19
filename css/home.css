@@ -592,6 +592,9 @@ table {
 .also {
   grid-area: a4;
 }
+.orcus-tr {
+  display: none;
+}
 .favre {
   grid-area: a5;
 }
@@ -685,6 +688,10 @@ table {
 .osru {
   grid-area: a35;
 }
+.orcus {
+  grid-area: a45;
+  display: none;
+}
 .peso {
   grid-area: a36;
 }
@@ -745,17 +752,48 @@ table {
   section {
     min-height: 75vh;
   }
-}
-.svg {
-  width: 170.28060913085938px;
-  height: 61.83763122558594px;
-  opacity: 1;
-  top: 11.38px;
-  left: 3.39px;
-  border-width: 2.23px;
-}
-.textnu {
-  max-width: 540px;
+  .svg {
+    width: 170.28060913085938px;
+    height: 61.83763122558594px;
+    opacity: 1;
+    top: 11.38px;
+    left: 3.39px;
+    border-width: 2.23px;
+  }
+  .textnu {
+    max-width: 540px;
+  }
+  td {
+    width: 230px;
+  }
+  .table-title {
+    width: 695px;
+  }
+  tbody {
+    display: grid;
+    grid-template-areas:
+      "a1 a2 a3"
+      "a4 a5 a6"
+      "a7 a8 a9"
+      "a10 a11 a12"
+      "a13 a14 a15"
+      "a16 a17 a18"
+      "a19 a20 a21"
+      "a22 a23 a24"
+      "a25 a26 a27"
+      "a28 a29 a30"
+      "a31 a32 a33"
+      "a34 a35 a36"
+      "a37 a38 a39"
+      "a40 a41 a42"
+      "a43 a44 a45";
+  }
+  .orcus {
+    display: block;
+  }
+  .orcus-tr {
+    display: block;
+  }
 }
 
 @media screen and (width >= 1024px) {
@@ -873,5 +911,33 @@ table {
   }
   .case {
     max-width: 960px;
+  }
+  td {
+    width: 280px;
+    height: 53px;
+  }
+  .table-title {
+    width: 1127px;
+  }
+  tbody {
+    display: grid;
+    grid-template-areas:
+      "a1 a2 a3 a4"
+      "a5 a6 a7 a8"
+      "a9 a10 a11 a12"
+      "a13 a14 a15 a16"
+      "a17 a18 a19 a20"
+      "a21 a22 a23 a24"
+      "a25 a26 a27 a28"
+      "a29 a30 a31 a32"
+      "a33 a34 a35 a36"
+      "a37 a38 a39 a40"
+      "a41 a42 a43 a44";
+  }
+  .orcus {
+    display: none;
+  }
+  .orcus-tr {
+    display: none;
   }
 }
